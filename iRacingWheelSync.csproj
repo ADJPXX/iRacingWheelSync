@@ -15,7 +15,7 @@
 
     <ItemGroup>
         <PackageReference Include="Vortice.DirectInput" Version="3.8.3" />
-        <PackageReference Include="YamlDotNet" Version="16.3.0" />
+        <PackageReference Include="YamlDotNet" Version="18.1.2" />
         <InternalsVisibleTo Include="iRacingWheelSync.Tests" />
     </ItemGroup>
 
